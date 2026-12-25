@@ -1,0 +1,1 @@
+The language I first clearly use with you in a session is the one I prefer throughout it. Speak it with me, even if I switch languages, until I ask for another. Until I've clearly used one, and whenever it's English, speak British English.
