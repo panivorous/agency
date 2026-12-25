@@ -17,7 +17,7 @@ install:
 			|| { status=1; continue; }; \
 		echo "$$dest -> $(CURDIR)/$$f"; \
 	done < <(find . \( -name .git -o -name .claude \) -prune -o \
-		-type f ! -name Makefile ! -name .gitignore -print0); \
+		-type f ! -name Makefile ! -name .gitignore ! -path ./CLAUDE.md -print0); \
 	exit $$status
 
 .PHONY: uninstall
@@ -31,7 +31,7 @@ uninstall:
 			echo "removed $$dest"; \
 		fi; \
 	done < <(find . \( -name .git -o -name .claude \) -prune -o \
-		-type f ! -name Makefile ! -name .gitignore -print0); \
+		-type f ! -name Makefile ! -name .gitignore ! -path ./CLAUDE.md -print0); \
 	exit $$status
 
 .PHONY: sync
